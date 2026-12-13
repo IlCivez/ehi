@@ -46,15 +46,14 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     <path id="hf" d="M100 165C40 120 12 88 12 55 12 30 32 12 56 12c18 0 34 10 44 26 10-16 26-26 44-26 24 0 44 18 44 43 0 33-28 65-88 110z"/>
     <path id="h" d="M100 165C40 120 12 88 12 55 12 30 32 12 56 12c18 0 34 10 44 26 10-16 26-26 44-26 24 0 44 18 44 43 0 33-28 65-88 110z"/>
   </svg>
-  <p id="msg" aria-live="polite"><span>Ehi, tu.</span></p>
+  <p id="msg" aria-live="polite"><span>Ehi, Agnese.</span></p>
   <div id="dots"></div>
   <p id="hint">tocca lo schermo</p>
   <button id="again" type="button">Rileggi da capo</button>
 </main>
 <script>
 {
-  const raw = decodeURIComponent(location.hash.slice(1)).replace(/[-_]/g,' ').trim();
-  const name = raw ? raw[0].toUpperCase() + raw.slice(1) : '';
+  const name = 'Agnese';
   const lines = [
     name ? `Ehi, ${name}.` : 'Ehi, tu.',
     'Sì, proprio tu che stai leggendo.',
